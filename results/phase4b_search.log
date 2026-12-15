@@ -1,0 +1,45 @@
+stage 1: 15552 fits in 877s
+stage 2: 3840 fits in 510s
+rivals: 5440 fits in 307s
+
+== drift: selected on development data
+  flyhash standard           0.853  prep=z        {'wiring': 'sum', 'output': 'binary', 'wta_frac': 0.3, 'n_inputs': 3, 'n_kc': 2000, 'C': 1.0}
+  flyhash +prep              0.853  prep=z        {'wiring': 'sum', 'output': 'binary', 'wta_frac': 0.3, 'n_inputs': 3, 'n_kc': 2000, 'C': 1.0}
+  flyhash +wiring            0.860  prep=z        {'wiring': 'sensor', 'output': 'binary', 'wta_frac': 0.2, 'n_inputs': 3, 'n_kc': 2000, 'C': 1.0}
+  flyhash +output            0.853  prep=z        {'wiring': 'sum', 'output': 'binary', 'wta_frac': 0.3, 'n_inputs': 3, 'n_kc': 2000, 'C': 1.0}
+  flyhash +prep+wiring       0.861  prep=pattern  {'wiring': 'signed', 'output': 'binary', 'wta_frac': 0.3, 'n_inputs': 3, 'n_kc': 2000, 'C': 1.0}
+  flyhash +prep+output       0.860  prep=log      {'wiring': 'sum', 'output': 'value', 'wta_frac': 0.3, 'n_inputs': 3, 'n_kc': 2000, 'C': 10.0}
+  flyhash +wiring+output     0.860  prep=z        {'wiring': 'sensor', 'output': 'binary', 'wta_frac': 0.2, 'n_inputs': 3, 'n_kc': 2000, 'C': 1.0}
+  flyhash OPTIMIZED          0.890  prep=z_l2     {'wiring': 'sensor', 'output': 'value', 'wta_frac': 0.3, 'n_inputs': 12, 'n_kc': 2000, 'C': 1.0}
+  raw_linear                 0.851  prep=pattern  {'C': 10.0}
+  lsh_linear                 0.868  prep=log      {'n_bits': 8000, 'C': 1.0}
+  svm_rbf                    0.828  prep=log      {'C': 1000.0, 'gamma': 0.001}
+  random_forest              0.763  prep=z_l2     {'n_estimators': 300, 'max_features': 'sqrt', 'min_samples_leaf': 1}
+  mlp                        0.869  prep=z_l2     {'h': 128, 'alpha': 0.01}
+  raw_knn                    0.747  prep=log      {'k': 3}
+  best dev F1 by prep: {'log': 0.86, 'pattern': 0.861, 'z': 0.86, 'z_l2': 0.874}
+  best dev F1 by wiring: {'sensor': 0.874, 'signed': 0.864, 'sum': 0.86}
+  best dev F1 by output: {'binary': 0.861, 'excess': 0.85, 'value': 0.874}
+  best dev F1 by wta_frac: {0.05: 0.818, 0.1: 0.83, 0.2: 0.86, 0.3: 0.874}
+  best dev F1 by n_inputs: {3: 0.861, 6: 0.874, 12: 0.871}
+
+== weak: selected on development data
+  flyhash standard           0.772  prep=z        {'wiring': 'sum', 'output': 'binary', 'wta_frac': 0.2, 'n_inputs': 6, 'n_kc': 2000, 'C': 1.0}
+  flyhash +prep              0.951  prep=pattern  {'wiring': 'sum', 'output': 'binary', 'wta_frac': 0.3, 'n_inputs': 6, 'n_kc': 2000, 'C': 0.1}
+  flyhash +wiring            0.784  prep=z        {'wiring': 'signed', 'output': 'binary', 'wta_frac': 0.3, 'n_inputs': 3, 'n_kc': 2000, 'C': 100.0}
+  flyhash +output            0.817  prep=z        {'wiring': 'sum', 'output': 'value', 'wta_frac': 0.3, 'n_inputs': 6, 'n_kc': 2000, 'C': 0.1}
+  flyhash +prep+wiring       0.967  prep=pattern  {'wiring': 'sensor', 'output': 'binary', 'wta_frac': 0.1, 'n_inputs': 6, 'n_kc': 2000, 'C': 1.0}
+  flyhash +prep+output       0.985  prep=pattern  {'wiring': 'sum', 'output': 'excess', 'wta_frac': 0.3, 'n_inputs': 6, 'n_kc': 2000, 'C': 1.0}
+  flyhash +wiring+output     0.935  prep=z        {'wiring': 'signed', 'output': 'value', 'wta_frac': 0.3, 'n_inputs': 3, 'n_kc': 2000, 'C': 1.0}
+  flyhash OPTIMIZED          0.987  prep=pattern  {'wiring': 'signed', 'output': 'excess', 'wta_frac': 0.3, 'n_inputs': 3, 'n_kc': 2000, 'C': 1.0}
+  raw_linear                 0.982  prep=pattern  {'C': 1.0}
+  lsh_linear                 0.957  prep=pattern  {'n_bits': 8000, 'C': 0.1}
+  svm_rbf                    0.989  prep=pattern  {'C': 10.0, 'gamma': 0.01}
+  random_forest              0.788  prep=pattern  {'n_estimators': 300, 'max_features': 'sqrt', 'min_samples_leaf': 1}
+  mlp                        0.959  prep=pattern  {'h': 128, 'alpha': 0.01}
+  raw_knn                    0.992  prep=pattern  {'k': 1}
+  best dev F1 by prep: {'log': 0.969, 'pattern': 0.988, 'z': 0.935, 'z_l2': 0.811}
+  best dev F1 by wiring: {'sensor': 0.988, 'signed': 0.985, 'sum': 0.985}
+  best dev F1 by output: {'binary': 0.967, 'excess': 0.985, 'value': 0.988}
+  best dev F1 by wta_frac: {0.05: 0.983, 0.1: 0.98, 0.2: 0.981, 0.3: 0.988}
+  best dev F1 by n_inputs: {3: 0.981, 6: 0.985, 12: 0.988}

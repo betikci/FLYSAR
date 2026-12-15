@@ -1,0 +1,50 @@
+selection sha256: 2639910baf77b99366895f88ffa7c96e2a4b355611e2f54b09478a58820f2a45
+ task                  entry  mean   std  main_minus_entry  wins  losses
+drift             raw_linear 0.467 0.018            -0.029     1       9
+drift        flyhash +wiring 0.465 0.032            -0.027     2       8
+drift flyhash +wiring+output 0.465 0.032            -0.027     2       8
+drift      flyhash OPTIMIZED 0.438 0.032             0.000     0       0
+drift                    mlp 0.428 0.034             0.009     6       4
+drift   flyhash +prep+output 0.413 0.065             0.024     8       2
+drift             lsh_linear 0.381 0.029             0.057     8       2
+drift       flyhash standard 0.367 0.033             0.071    10       0
+drift          flyhash +prep 0.367 0.033             0.071    10       0
+drift        flyhash +output 0.367 0.033             0.071    10       0
+drift                svm_rbf 0.357 0.029             0.080     9       1
+drift   flyhash +prep+wiring 0.348 0.019             0.090    10       0
+drift          random_forest 0.340 0.023             0.098    10       0
+drift                raw_knn 0.332 0.013             0.106    10       0
+ weak             raw_linear 0.832 0.020            -0.032     1       9
+ weak                raw_knn 0.831 0.012            -0.032     1       9
+ weak   flyhash +prep+output 0.816 0.020            -0.016     1       9
+ weak             lsh_linear 0.804 0.010            -0.005     3       7
+ weak      flyhash OPTIMIZED 0.800 0.018             0.000     0       0
+ weak                    mlp 0.793 0.010             0.007     6       4
+ weak          flyhash +prep 0.789 0.027             0.011     5       5
+ weak                svm_rbf 0.785 0.030             0.015     8       2
+ weak   flyhash +prep+wiring 0.769 0.020             0.030     9       1
+ weak        flyhash +output 0.670 0.027             0.130    10       0
+ weak          random_forest 0.657 0.021             0.142    10       0
+ weak flyhash +wiring+output 0.650 0.018             0.149    10       0
+ weak        flyhash +wiring 0.550 0.063             0.250    10       0
+ weak       flyhash standard 0.489 0.070             0.311    10       0
+
+Drift by batch
+group                      b7     b8     b9    b10
+entry                                             
+flyhash +output         0.416  0.267  0.398  0.385
+flyhash +prep           0.416  0.267  0.398  0.385
+flyhash +prep+output    0.600  0.203  0.336  0.514
+flyhash +prep+wiring    0.373  0.170  0.429  0.417
+flyhash +wiring         0.525  0.398  0.478  0.457
+flyhash +wiring+output  0.525  0.398  0.478  0.457
+flyhash OPTIMIZED       0.543  0.277  0.492  0.439
+flyhash standard        0.416  0.267  0.398  0.385
+lsh_linear              0.514  0.220  0.328  0.461
+mlp                     0.435  0.346  0.498  0.434
+random_forest           0.372  0.236  0.361  0.393
+raw_knn                 0.437  0.147  0.288  0.454
+raw_linear              0.645  0.324  0.345  0.553
+svm_rbf                 0.510  0.196  0.355  0.369
+
+non-converged fits: {}

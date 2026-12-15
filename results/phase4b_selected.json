@@ -1,0 +1,320 @@
+{
+ "drift": {
+  "flyhash standard": {
+   "model": "flyhash",
+   "prep": "z",
+   "params": {
+    "wiring": "sum",
+    "output": "binary",
+    "wta_frac": 0.3,
+    "n_inputs": 3,
+    "n_kc": 2000,
+    "C": 1.0
+   },
+   "dev_f1": 0.8527
+  },
+  "flyhash +prep": {
+   "model": "flyhash",
+   "prep": "z",
+   "params": {
+    "wiring": "sum",
+    "output": "binary",
+    "wta_frac": 0.3,
+    "n_inputs": 3,
+    "n_kc": 2000,
+    "C": 1.0
+   },
+   "dev_f1": 0.8527
+  },
+  "flyhash +wiring": {
+   "model": "flyhash",
+   "prep": "z",
+   "params": {
+    "wiring": "sensor",
+    "output": "binary",
+    "wta_frac": 0.2,
+    "n_inputs": 3,
+    "n_kc": 2000,
+    "C": 1.0
+   },
+   "dev_f1": 0.8599
+  },
+  "flyhash +output": {
+   "model": "flyhash",
+   "prep": "z",
+   "params": {
+    "wiring": "sum",
+    "output": "binary",
+    "wta_frac": 0.3,
+    "n_inputs": 3,
+    "n_kc": 2000,
+    "C": 1.0
+   },
+   "dev_f1": 0.8527
+  },
+  "flyhash +prep+wiring": {
+   "model": "flyhash",
+   "prep": "pattern",
+   "params": {
+    "wiring": "signed",
+    "output": "binary",
+    "wta_frac": 0.3,
+    "n_inputs": 3,
+    "n_kc": 2000,
+    "C": 1.0
+   },
+   "dev_f1": 0.8609
+  },
+  "flyhash +prep+output": {
+   "model": "flyhash",
+   "prep": "log",
+   "params": {
+    "wiring": "sum",
+    "output": "value",
+    "wta_frac": 0.3,
+    "n_inputs": 3,
+    "n_kc": 2000,
+    "C": 10.0
+   },
+   "dev_f1": 0.8596
+  },
+  "flyhash +wiring+output": {
+   "model": "flyhash",
+   "prep": "z",
+   "params": {
+    "wiring": "sensor",
+    "output": "binary",
+    "wta_frac": 0.2,
+    "n_inputs": 3,
+    "n_kc": 2000,
+    "C": 1.0
+   },
+   "dev_f1": 0.8599
+  },
+  "flyhash OPTIMIZED": {
+   "model": "flyhash",
+   "prep": "z_l2",
+   "params": {
+    "wiring": "sensor",
+    "output": "value",
+    "wta_frac": 0.3,
+    "n_inputs": 12,
+    "n_kc": 2000,
+    "C": 1.0
+   },
+   "dev_f1": 0.89
+  },
+  "raw_linear": {
+   "model": "raw_linear",
+   "prep": "pattern",
+   "params": {
+    "C": 10.0
+   },
+   "dev_f1": 0.8508
+  },
+  "lsh_linear": {
+   "model": "lsh_linear",
+   "prep": "log",
+   "params": {
+    "n_bits": 8000,
+    "C": 1.0
+   },
+   "dev_f1": 0.8684
+  },
+  "svm_rbf": {
+   "model": "svm_rbf",
+   "prep": "log",
+   "params": {
+    "C": 1000.0,
+    "gamma": 0.001
+   },
+   "dev_f1": 0.8279
+  },
+  "random_forest": {
+   "model": "random_forest",
+   "prep": "z_l2",
+   "params": {
+    "n_estimators": 300,
+    "max_features": "sqrt",
+    "min_samples_leaf": 1
+   },
+   "dev_f1": 0.7634
+  },
+  "mlp": {
+   "model": "mlp",
+   "prep": "z_l2",
+   "params": {
+    "h": 128,
+    "alpha": 0.01
+   },
+   "dev_f1": 0.8686
+  },
+  "raw_knn": {
+   "model": "raw_knn",
+   "prep": "log",
+   "params": {
+    "k": 3
+   },
+   "dev_f1": 0.7467
+  }
+ },
+ "weak": {
+  "flyhash standard": {
+   "model": "flyhash",
+   "prep": "z",
+   "params": {
+    "wiring": "sum",
+    "output": "binary",
+    "wta_frac": 0.2,
+    "n_inputs": 6,
+    "n_kc": 2000,
+    "C": 1.0
+   },
+   "dev_f1": 0.7719
+  },
+  "flyhash +prep": {
+   "model": "flyhash",
+   "prep": "pattern",
+   "params": {
+    "wiring": "sum",
+    "output": "binary",
+    "wta_frac": 0.3,
+    "n_inputs": 6,
+    "n_kc": 2000,
+    "C": 0.1
+   },
+   "dev_f1": 0.9507
+  },
+  "flyhash +wiring": {
+   "model": "flyhash",
+   "prep": "z",
+   "params": {
+    "wiring": "signed",
+    "output": "binary",
+    "wta_frac": 0.3,
+    "n_inputs": 3,
+    "n_kc": 2000,
+    "C": 100.0
+   },
+   "dev_f1": 0.7845
+  },
+  "flyhash +output": {
+   "model": "flyhash",
+   "prep": "z",
+   "params": {
+    "wiring": "sum",
+    "output": "value",
+    "wta_frac": 0.3,
+    "n_inputs": 6,
+    "n_kc": 2000,
+    "C": 0.1
+   },
+   "dev_f1": 0.8167
+  },
+  "flyhash +prep+wiring": {
+   "model": "flyhash",
+   "prep": "pattern",
+   "params": {
+    "wiring": "sensor",
+    "output": "binary",
+    "wta_frac": 0.1,
+    "n_inputs": 6,
+    "n_kc": 2000,
+    "C": 1.0
+   },
+   "dev_f1": 0.9671
+  },
+  "flyhash +prep+output": {
+   "model": "flyhash",
+   "prep": "pattern",
+   "params": {
+    "wiring": "sum",
+    "output": "excess",
+    "wta_frac": 0.3,
+    "n_inputs": 6,
+    "n_kc": 2000,
+    "C": 1.0
+   },
+   "dev_f1": 0.9848
+  },
+  "flyhash +wiring+output": {
+   "model": "flyhash",
+   "prep": "z",
+   "params": {
+    "wiring": "signed",
+    "output": "value",
+    "wta_frac": 0.3,
+    "n_inputs": 3,
+    "n_kc": 2000,
+    "C": 1.0
+   },
+   "dev_f1": 0.9346
+  },
+  "flyhash OPTIMIZED": {
+   "model": "flyhash",
+   "prep": "pattern",
+   "params": {
+    "wiring": "signed",
+    "output": "excess",
+    "wta_frac": 0.3,
+    "n_inputs": 3,
+    "n_kc": 2000,
+    "C": 1.0
+   },
+   "dev_f1": 0.9865
+  },
+  "raw_linear": {
+   "model": "raw_linear",
+   "prep": "pattern",
+   "params": {
+    "C": 1.0
+   },
+   "dev_f1": 0.9818
+  },
+  "lsh_linear": {
+   "model": "lsh_linear",
+   "prep": "pattern",
+   "params": {
+    "n_bits": 8000,
+    "C": 0.1
+   },
+   "dev_f1": 0.9568
+  },
+  "svm_rbf": {
+   "model": "svm_rbf",
+   "prep": "pattern",
+   "params": {
+    "C": 10.0,
+    "gamma": 0.01
+   },
+   "dev_f1": 0.9892
+  },
+  "random_forest": {
+   "model": "random_forest",
+   "prep": "pattern",
+   "params": {
+    "n_estimators": 300,
+    "max_features": "sqrt",
+    "min_samples_leaf": 1
+   },
+   "dev_f1": 0.7878
+  },
+  "mlp": {
+   "model": "mlp",
+   "prep": "pattern",
+   "params": {
+    "h": 128,
+    "alpha": 0.01
+   },
+   "dev_f1": 0.9592
+  },
+  "raw_knn": {
+   "model": "raw_knn",
+   "prep": "pattern",
+   "params": {
+    "k": 1
+   },
+   "dev_f1": 0.992
+  }
+ }
+}

@@ -1,0 +1,701 @@
+task,entry,seed,group,f1,nonconverged
+drift,flyhash standard,0,b7,0.387216834216344,0
+drift,flyhash standard,0,b8,0.30405714688558705,0
+drift,flyhash standard,0,b9,0.3893666896604542,0
+drift,flyhash standard,0,b10,0.36666681043014865,0
+drift,flyhash standard,1,b7,0.4415415707382782,0
+drift,flyhash standard,1,b8,0.3143001443001443,0
+drift,flyhash standard,1,b9,0.42667218186388306,0
+drift,flyhash standard,1,b10,0.37884142588650155,0
+drift,flyhash standard,2,b7,0.3799876154081565,0
+drift,flyhash standard,2,b8,0.23256621610823236,0
+drift,flyhash standard,2,b9,0.4128747795414462,0
+drift,flyhash standard,2,b10,0.3852121532661708,0
+drift,flyhash standard,3,b7,0.3805101399614268,0
+drift,flyhash standard,3,b8,0.26445190265414986,0
+drift,flyhash standard,3,b9,0.3631877260553937,0
+drift,flyhash standard,3,b10,0.40363675410906397,0
+drift,flyhash standard,4,b7,0.4435069817541897,0
+drift,flyhash standard,4,b8,0.20925407199917,0
+drift,flyhash standard,4,b9,0.4223433781506369,0
+drift,flyhash standard,4,b10,0.39249887616184626,0
+drift,flyhash standard,5,b7,0.4108935722004717,0
+drift,flyhash standard,5,b8,0.2675295720883075,0
+drift,flyhash standard,5,b9,0.4975160395053777,0
+drift,flyhash standard,5,b10,0.3705889958441388,0
+drift,flyhash standard,6,b7,0.45292653262392174,0
+drift,flyhash standard,6,b8,0.2643216338259442,0
+drift,flyhash standard,6,b9,0.4074199197627221,0
+drift,flyhash standard,6,b10,0.3809175760561123,0
+drift,flyhash standard,7,b7,0.3744194579378301,0
+drift,flyhash standard,7,b8,0.17955297843028398,0
+drift,flyhash standard,7,b9,0.3402320457143546,0
+drift,flyhash standard,7,b10,0.3468564633809583,0
+drift,flyhash standard,8,b7,0.48071414336254376,0
+drift,flyhash standard,8,b8,0.3788150303694345,0
+drift,flyhash standard,8,b9,0.4358615816606475,0
+drift,flyhash standard,8,b10,0.4319432634624907,0
+drift,flyhash standard,9,b7,0.4111491043509015,0
+drift,flyhash standard,9,b8,0.2578522610537361,0
+drift,flyhash standard,9,b9,0.2827026801476874,0
+drift,flyhash standard,9,b10,0.39655661838532913,0
+drift,flyhash +prep,0,b7,0.387216834216344,0
+drift,flyhash +prep,0,b8,0.30405714688558705,0
+drift,flyhash +prep,0,b9,0.3893666896604542,0
+drift,flyhash +prep,0,b10,0.36666681043014865,0
+drift,flyhash +prep,1,b7,0.4415415707382782,0
+drift,flyhash +prep,1,b8,0.3143001443001443,0
+drift,flyhash +prep,1,b9,0.42667218186388306,0
+drift,flyhash +prep,1,b10,0.37884142588650155,0
+drift,flyhash +prep,2,b7,0.3799876154081565,0
+drift,flyhash +prep,2,b8,0.23256621610823236,0
+drift,flyhash +prep,2,b9,0.4128747795414462,0
+drift,flyhash +prep,2,b10,0.3852121532661708,0
+drift,flyhash +prep,3,b7,0.3805101399614268,0
+drift,flyhash +prep,3,b8,0.26445190265414986,0
+drift,flyhash +prep,3,b9,0.3631877260553937,0
+drift,flyhash +prep,3,b10,0.40363675410906397,0
+drift,flyhash +prep,4,b7,0.4435069817541897,0
+drift,flyhash +prep,4,b8,0.20925407199917,0
+drift,flyhash +prep,4,b9,0.4223433781506369,0
+drift,flyhash +prep,4,b10,0.39249887616184626,0
+drift,flyhash +prep,5,b7,0.4108935722004717,0
+drift,flyhash +prep,5,b8,0.2675295720883075,0
+drift,flyhash +prep,5,b9,0.4975160395053777,0
+drift,flyhash +prep,5,b10,0.3705889958441388,0
+drift,flyhash +prep,6,b7,0.45292653262392174,0
+drift,flyhash +prep,6,b8,0.2643216338259442,0
+drift,flyhash +prep,6,b9,0.4074199197627221,0
+drift,flyhash +prep,6,b10,0.3809175760561123,0
+drift,flyhash +prep,7,b7,0.3744194579378301,0
+drift,flyhash +prep,7,b8,0.17955297843028398,0
+drift,flyhash +prep,7,b9,0.3402320457143546,0
+drift,flyhash +prep,7,b10,0.3468564633809583,0
+drift,flyhash +prep,8,b7,0.48071414336254376,0
+drift,flyhash +prep,8,b8,0.3788150303694345,0
+drift,flyhash +prep,8,b9,0.4358615816606475,0
+drift,flyhash +prep,8,b10,0.4319432634624907,0
+drift,flyhash +prep,9,b7,0.4111491043509015,0
+drift,flyhash +prep,9,b8,0.2578522610537361,0
+drift,flyhash +prep,9,b9,0.2827026801476874,0
+drift,flyhash +prep,9,b10,0.39655661838532913,0
+drift,flyhash +wiring,0,b7,0.5837766951698214,0
+drift,flyhash +wiring,0,b8,0.46942664383840854,0
+drift,flyhash +wiring,0,b9,0.5271712501705483,0
+drift,flyhash +wiring,0,b10,0.4599030430544333,0
+drift,flyhash +wiring,1,b7,0.5092217206390276,0
+drift,flyhash +wiring,1,b8,0.40384923081693963,0
+drift,flyhash +wiring,1,b9,0.5143105424205939,0
+drift,flyhash +wiring,1,b10,0.45279195446668674,0
+drift,flyhash +wiring,2,b7,0.5583541052288905,0
+drift,flyhash +wiring,2,b8,0.33935648165920296,0
+drift,flyhash +wiring,2,b9,0.5116210196482144,0
+drift,flyhash +wiring,2,b10,0.451875186937935,0
+drift,flyhash +wiring,3,b7,0.4752902306543552,0
+drift,flyhash +wiring,3,b8,0.3337572776394186,0
+drift,flyhash +wiring,3,b9,0.4455059741037466,0
+drift,flyhash +wiring,3,b10,0.47050054123425916,0
+drift,flyhash +wiring,4,b7,0.5068091921122234,0
+drift,flyhash +wiring,4,b8,0.45569854524701725,0
+drift,flyhash +wiring,4,b9,0.5193425768722882,0
+drift,flyhash +wiring,4,b10,0.44065810959806245,0
+drift,flyhash +wiring,5,b7,0.566128618755335,0
+drift,flyhash +wiring,5,b8,0.5227734113144448,0
+drift,flyhash +wiring,5,b9,0.4649359255542616,0
+drift,flyhash +wiring,5,b10,0.4844647669695787,0
+drift,flyhash +wiring,6,b7,0.46181457813529087,0
+drift,flyhash +wiring,6,b8,0.39514660486614334,0
+drift,flyhash +wiring,6,b9,0.5129992895781534,0
+drift,flyhash +wiring,6,b10,0.4245340972743508,0
+drift,flyhash +wiring,7,b7,0.5276289109064619,0
+drift,flyhash +wiring,7,b8,0.47490706461294696,0
+drift,flyhash +wiring,7,b9,0.3784539612075844,0
+drift,flyhash +wiring,7,b10,0.457890054254483,0
+drift,flyhash +wiring,8,b7,0.5283898007969916,0
+drift,flyhash +wiring,8,b8,0.3329771928783215,0
+drift,flyhash +wiring,8,b9,0.5101622394143832,0
+drift,flyhash +wiring,8,b10,0.4830626527934165,0
+drift,flyhash +wiring,9,b7,0.5335792885955738,0
+drift,flyhash +wiring,9,b8,0.2556200121941266,0
+drift,flyhash +wiring,9,b9,0.39314778837905373,0
+drift,flyhash +wiring,9,b10,0.44626161458147223,0
+drift,flyhash +output,0,b7,0.387216834216344,0
+drift,flyhash +output,0,b8,0.30405714688558705,0
+drift,flyhash +output,0,b9,0.3893666896604542,0
+drift,flyhash +output,0,b10,0.36666681043014865,0
+drift,flyhash +output,1,b7,0.4415415707382782,0
+drift,flyhash +output,1,b8,0.3143001443001443,0
+drift,flyhash +output,1,b9,0.42667218186388306,0
+drift,flyhash +output,1,b10,0.37884142588650155,0
+drift,flyhash +output,2,b7,0.3799876154081565,0
+drift,flyhash +output,2,b8,0.23256621610823236,0
+drift,flyhash +output,2,b9,0.4128747795414462,0
+drift,flyhash +output,2,b10,0.3852121532661708,0
+drift,flyhash +output,3,b7,0.3805101399614268,0
+drift,flyhash +output,3,b8,0.26445190265414986,0
+drift,flyhash +output,3,b9,0.3631877260553937,0
+drift,flyhash +output,3,b10,0.40363675410906397,0
+drift,flyhash +output,4,b7,0.4435069817541897,0
+drift,flyhash +output,4,b8,0.20925407199917,0
+drift,flyhash +output,4,b9,0.4223433781506369,0
+drift,flyhash +output,4,b10,0.39249887616184626,0
+drift,flyhash +output,5,b7,0.4108935722004717,0
+drift,flyhash +output,5,b8,0.2675295720883075,0
+drift,flyhash +output,5,b9,0.4975160395053777,0
+drift,flyhash +output,5,b10,0.3705889958441388,0
+drift,flyhash +output,6,b7,0.45292653262392174,0
+drift,flyhash +output,6,b8,0.2643216338259442,0
+drift,flyhash +output,6,b9,0.4074199197627221,0
+drift,flyhash +output,6,b10,0.3809175760561123,0
+drift,flyhash +output,7,b7,0.3744194579378301,0
+drift,flyhash +output,7,b8,0.17955297843028398,0
+drift,flyhash +output,7,b9,0.3402320457143546,0
+drift,flyhash +output,7,b10,0.3468564633809583,0
+drift,flyhash +output,8,b7,0.48071414336254376,0
+drift,flyhash +output,8,b8,0.3788150303694345,0
+drift,flyhash +output,8,b9,0.4358615816606475,0
+drift,flyhash +output,8,b10,0.4319432634624907,0
+drift,flyhash +output,9,b7,0.4111491043509015,0
+drift,flyhash +output,9,b8,0.2578522610537361,0
+drift,flyhash +output,9,b9,0.2827026801476874,0
+drift,flyhash +output,9,b10,0.39655661838532913,0
+drift,flyhash +prep+wiring,0,b7,0.38871404288295447,0
+drift,flyhash +prep+wiring,0,b8,0.10039605784286636,0
+drift,flyhash +prep+wiring,0,b9,0.4047216907566962,0
+drift,flyhash +prep+wiring,0,b10,0.40673484432784496,0
+drift,flyhash +prep+wiring,1,b7,0.367402196583142,0
+drift,flyhash +prep+wiring,1,b8,0.19183140435358056,0
+drift,flyhash +prep+wiring,1,b9,0.3571837865764877,0
+drift,flyhash +prep+wiring,1,b10,0.4331378799860271,0
+drift,flyhash +prep+wiring,2,b7,0.3683905327664157,0
+drift,flyhash +prep+wiring,2,b8,0.06649490860017175,0
+drift,flyhash +prep+wiring,2,b9,0.40610409212811144,0
+drift,flyhash +prep+wiring,2,b10,0.4279635959533315,0
+drift,flyhash +prep+wiring,3,b7,0.3584922435469305,0
+drift,flyhash +prep+wiring,3,b8,0.19049176469338538,0
+drift,flyhash +prep+wiring,3,b9,0.42999329783845236,0
+drift,flyhash +prep+wiring,3,b10,0.42058316328277384,0
+drift,flyhash +prep+wiring,4,b7,0.3586799877244568,0
+drift,flyhash +prep+wiring,4,b8,0.23852459245237714,0
+drift,flyhash +prep+wiring,4,b9,0.4745834484836404,0
+drift,flyhash +prep+wiring,4,b10,0.4180655882429713,0
+drift,flyhash +prep+wiring,5,b7,0.3704907985114569,0
+drift,flyhash +prep+wiring,5,b8,0.19850241545893718,0
+drift,flyhash +prep+wiring,5,b9,0.45170632938983735,0
+drift,flyhash +prep+wiring,5,b10,0.41491996154281613,0
+drift,flyhash +prep+wiring,6,b7,0.36086266151339724,0
+drift,flyhash +prep+wiring,6,b8,0.2175800558779282,0
+drift,flyhash +prep+wiring,6,b9,0.35769788355559157,0
+drift,flyhash +prep+wiring,6,b10,0.40709241031585197,0
+drift,flyhash +prep+wiring,7,b7,0.3724799804706356,0
+drift,flyhash +prep+wiring,7,b8,0.07763052520085768,0
+drift,flyhash +prep+wiring,7,b9,0.534571702067531,0
+drift,flyhash +prep+wiring,7,b10,0.3879405769203476,0
+drift,flyhash +prep+wiring,8,b7,0.4001985500858341,0
+drift,flyhash +prep+wiring,8,b8,0.2823645160543556,0
+drift,flyhash +prep+wiring,8,b9,0.36437694250194247,0
+drift,flyhash +prep+wiring,8,b10,0.4316523994983908,0
+drift,flyhash +prep+wiring,9,b7,0.38884150587102245,0
+drift,flyhash +prep+wiring,9,b8,0.13465608465608467,0
+drift,flyhash +prep+wiring,9,b9,0.5132585490483886,0
+drift,flyhash +prep+wiring,9,b10,0.4261832068989007,0
+drift,flyhash +prep+output,0,b7,0.6690117636363824,0
+drift,flyhash +prep+output,0,b8,0.2937891786575997,0
+drift,flyhash +prep+output,0,b9,0.49688959535686267,0
+drift,flyhash +prep+output,0,b10,0.5833409829968077,0
+drift,flyhash +prep+output,1,b7,0.5654445926100907,0
+drift,flyhash +prep+output,1,b8,0.25248696804652937,0
+drift,flyhash +prep+output,1,b9,0.4093883215841749,0
+drift,flyhash +prep+output,1,b10,0.5043922387224082,0
+drift,flyhash +prep+output,2,b7,0.6120596201018406,0
+drift,flyhash +prep+output,2,b8,0.11483334012581521,0
+drift,flyhash +prep+output,2,b9,0.24090577686770911,0
+drift,flyhash +prep+output,2,b10,0.534488115520893,0
+drift,flyhash +prep+output,3,b7,0.50421862400196,0
+drift,flyhash +prep+output,3,b8,0.07644144144144144,0
+drift,flyhash +prep+output,3,b9,0.23421262936689993,0
+drift,flyhash +prep+output,3,b10,0.43842151354249115,0
+drift,flyhash +prep+output,4,b7,0.6409425191561222,0
+drift,flyhash +prep+output,4,b8,0.30054756241438235,0
+drift,flyhash +prep+output,4,b9,0.3540659571909572,0
+drift,flyhash +prep+output,4,b10,0.48773515822550095,0
+drift,flyhash +prep+output,5,b7,0.6269136252534583,0
+drift,flyhash +prep+output,5,b8,0.2434531411542906,0
+drift,flyhash +prep+output,5,b9,0.2938067420930324,0
+drift,flyhash +prep+output,5,b10,0.5327820299258473,0
+drift,flyhash +prep+output,6,b7,0.6472483595631301,0
+drift,flyhash +prep+output,6,b8,0.1330575769360963,0
+drift,flyhash +prep+output,6,b9,0.32549760294967295,0
+drift,flyhash +prep+output,6,b10,0.5474509277796005,0
+drift,flyhash +prep+output,7,b7,0.484936556453938,0
+drift,flyhash +prep+output,7,b8,0.18604923537800425,0
+drift,flyhash +prep+output,7,b9,0.21502597540288382,0
+drift,flyhash +prep+output,7,b10,0.4491930947363583,0
+drift,flyhash +prep+output,8,b7,0.6622629974317338,0
+drift,flyhash +prep+output,8,b8,0.32077058520309953,0
+drift,flyhash +prep+output,8,b9,0.4705944970890623,0
+drift,flyhash +prep+output,8,b10,0.5684555164377324,0
+drift,flyhash +prep+output,9,b7,0.5903746951059992,0
+drift,flyhash +prep+output,9,b8,0.11214736144828504,0
+drift,flyhash +prep+output,9,b9,0.31810466639095675,0
+drift,flyhash +prep+output,9,b10,0.4980682830013731,0
+drift,flyhash +wiring+output,0,b7,0.5837766951698214,0
+drift,flyhash +wiring+output,0,b8,0.46942664383840854,0
+drift,flyhash +wiring+output,0,b9,0.5271712501705483,0
+drift,flyhash +wiring+output,0,b10,0.4599030430544333,0
+drift,flyhash +wiring+output,1,b7,0.5092217206390276,0
+drift,flyhash +wiring+output,1,b8,0.40384923081693963,0
+drift,flyhash +wiring+output,1,b9,0.5143105424205939,0
+drift,flyhash +wiring+output,1,b10,0.45279195446668674,0
+drift,flyhash +wiring+output,2,b7,0.5583541052288905,0
+drift,flyhash +wiring+output,2,b8,0.33935648165920296,0
+drift,flyhash +wiring+output,2,b9,0.5116210196482144,0
+drift,flyhash +wiring+output,2,b10,0.451875186937935,0
+drift,flyhash +wiring+output,3,b7,0.4752902306543552,0
+drift,flyhash +wiring+output,3,b8,0.3337572776394186,0
+drift,flyhash +wiring+output,3,b9,0.4455059741037466,0
+drift,flyhash +wiring+output,3,b10,0.47050054123425916,0
+drift,flyhash +wiring+output,4,b7,0.5068091921122234,0
+drift,flyhash +wiring+output,4,b8,0.45569854524701725,0
+drift,flyhash +wiring+output,4,b9,0.5193425768722882,0
+drift,flyhash +wiring+output,4,b10,0.44065810959806245,0
+drift,flyhash +wiring+output,5,b7,0.566128618755335,0
+drift,flyhash +wiring+output,5,b8,0.5227734113144448,0
+drift,flyhash +wiring+output,5,b9,0.4649359255542616,0
+drift,flyhash +wiring+output,5,b10,0.4844647669695787,0
+drift,flyhash +wiring+output,6,b7,0.46181457813529087,0
+drift,flyhash +wiring+output,6,b8,0.39514660486614334,0
+drift,flyhash +wiring+output,6,b9,0.5129992895781534,0
+drift,flyhash +wiring+output,6,b10,0.4245340972743508,0
+drift,flyhash +wiring+output,7,b7,0.5276289109064619,0
+drift,flyhash +wiring+output,7,b8,0.47490706461294696,0
+drift,flyhash +wiring+output,7,b9,0.3784539612075844,0
+drift,flyhash +wiring+output,7,b10,0.457890054254483,0
+drift,flyhash +wiring+output,8,b7,0.5283898007969916,0
+drift,flyhash +wiring+output,8,b8,0.3329771928783215,0
+drift,flyhash +wiring+output,8,b9,0.5101622394143832,0
+drift,flyhash +wiring+output,8,b10,0.4830626527934165,0
+drift,flyhash +wiring+output,9,b7,0.5335792885955738,0
+drift,flyhash +wiring+output,9,b8,0.2556200121941266,0
+drift,flyhash +wiring+output,9,b9,0.39314778837905373,0
+drift,flyhash +wiring+output,9,b10,0.44626161458147223,0
+drift,flyhash OPTIMIZED,0,b7,0.5449935483085846,0
+drift,flyhash OPTIMIZED,0,b8,0.3061998742154639,0
+drift,flyhash OPTIMIZED,0,b9,0.5178883867964589,0
+drift,flyhash OPTIMIZED,0,b10,0.43706262032409926,0
+drift,flyhash OPTIMIZED,1,b7,0.543093617153516,0
+drift,flyhash OPTIMIZED,1,b8,0.3074597966690424,0
+drift,flyhash OPTIMIZED,1,b9,0.5100521331899929,0
+drift,flyhash OPTIMIZED,1,b10,0.43253122243776637,0
+drift,flyhash OPTIMIZED,2,b7,0.510774074200972,0
+drift,flyhash OPTIMIZED,2,b8,0.1726956331573567,0
+drift,flyhash OPTIMIZED,2,b9,0.503620760887061,0
+drift,flyhash OPTIMIZED,2,b10,0.45225080634736076,0
+drift,flyhash OPTIMIZED,3,b7,0.5046471927842733,0
+drift,flyhash OPTIMIZED,3,b8,0.19472394220846234,0
+drift,flyhash OPTIMIZED,3,b9,0.44586853899756856,0
+drift,flyhash OPTIMIZED,3,b10,0.44863528283779547,0
+drift,flyhash OPTIMIZED,4,b7,0.5517414940343227,0
+drift,flyhash OPTIMIZED,4,b8,0.32794114466649676,0
+drift,flyhash OPTIMIZED,4,b9,0.49735829622824684,0
+drift,flyhash OPTIMIZED,4,b10,0.4251593773409752,0
+drift,flyhash OPTIMIZED,5,b7,0.5766698708325969,0
+drift,flyhash OPTIMIZED,5,b8,0.3183133337581016,0
+drift,flyhash OPTIMIZED,5,b9,0.4966324903167008,0
+drift,flyhash OPTIMIZED,5,b10,0.4338427790701982,0
+drift,flyhash OPTIMIZED,6,b7,0.5610118074772142,0
+drift,flyhash OPTIMIZED,6,b8,0.30431004518595756,0
+drift,flyhash OPTIMIZED,6,b9,0.504850813633524,0
+drift,flyhash OPTIMIZED,6,b10,0.4329154653155122,0
+drift,flyhash OPTIMIZED,7,b7,0.4987401524343569,0
+drift,flyhash OPTIMIZED,7,b8,0.14363069554660313,0
+drift,flyhash OPTIMIZED,7,b9,0.41505067398393414,0
+drift,flyhash OPTIMIZED,7,b10,0.4436373281106827,0
+drift,flyhash OPTIMIZED,8,b7,0.5668549195596613,0
+drift,flyhash OPTIMIZED,8,b8,0.3249502179646805,0
+drift,flyhash OPTIMIZED,8,b9,0.5223036581187955,0
+drift,flyhash OPTIMIZED,8,b10,0.43500914781939687,0
+drift,flyhash OPTIMIZED,9,b7,0.5710614088647628,0
+drift,flyhash OPTIMIZED,9,b8,0.3710847717612837,0
+drift,flyhash OPTIMIZED,9,b9,0.5089681706788226,0
+drift,flyhash OPTIMIZED,9,b10,0.45099107942967653,0
+drift,raw_linear,0,b7,0.6429399379921276,0
+drift,raw_linear,0,b8,0.3912623348363862,0
+drift,raw_linear,0,b9,0.33907426738094953,0
+drift,raw_linear,0,b10,0.53229767773177,0
+drift,raw_linear,1,b7,0.6602847483140968,0
+drift,raw_linear,1,b8,0.313752084435349,0
+drift,raw_linear,1,b9,0.32200635152143364,0
+drift,raw_linear,1,b10,0.5830594936739036,0
+drift,raw_linear,2,b7,0.6736632088259392,0
+drift,raw_linear,2,b8,0.31311712207531284,0
+drift,raw_linear,2,b9,0.34529899281014353,0
+drift,raw_linear,2,b10,0.5718844128398352,0
+drift,raw_linear,3,b7,0.6633071667568761,0
+drift,raw_linear,3,b8,0.32198284182609543,0
+drift,raw_linear,3,b9,0.31366386777498484,0
+drift,raw_linear,3,b10,0.5479684239277802,0
+drift,raw_linear,4,b7,0.6980783091057287,0
+drift,raw_linear,4,b8,0.33193358221962344,0
+drift,raw_linear,4,b9,0.32949871204843806,0
+drift,raw_linear,4,b10,0.5494320971198124,0
+drift,raw_linear,5,b7,0.63421751207546,0
+drift,raw_linear,5,b8,0.30652656558453667,0
+drift,raw_linear,5,b9,0.33506134971795093,0
+drift,raw_linear,5,b10,0.5739772114894525,0
+drift,raw_linear,6,b7,0.6671151240767154,0
+drift,raw_linear,6,b8,0.34459243463842965,0
+drift,raw_linear,6,b9,0.36585317111429294,0
+drift,raw_linear,6,b10,0.5816129768081549,0
+drift,raw_linear,7,b7,0.4766110580567103,0
+drift,raw_linear,7,b8,0.19524888540146043,0
+drift,raw_linear,7,b9,0.4674109104002743,0
+drift,raw_linear,7,b10,0.5473628443639497,0
+drift,raw_linear,8,b7,0.6418519127458062,0
+drift,raw_linear,8,b8,0.4026789689476256,0
+drift,raw_linear,8,b9,0.32577471657438145,0
+drift,raw_linear,8,b10,0.5082094135865364,0
+drift,raw_linear,9,b7,0.6963391272449228,0
+drift,raw_linear,9,b8,0.31763385415258744,0
+drift,raw_linear,9,b9,0.30919709288280467,0
+drift,raw_linear,9,b10,0.5348856767803573,0
+drift,lsh_linear,0,b7,0.5074134711876742,0
+drift,lsh_linear,0,b8,0.23423664259184818,0
+drift,lsh_linear,0,b9,0.335169573766065,0
+drift,lsh_linear,0,b10,0.46807052352764195,0
+drift,lsh_linear,1,b7,0.5088754090908494,0
+drift,lsh_linear,1,b8,0.1450756711117002,0
+drift,lsh_linear,1,b9,0.30434433188512294,0
+drift,lsh_linear,1,b10,0.4590827979577486,0
+drift,lsh_linear,2,b7,0.6209275629004343,0
+drift,lsh_linear,2,b8,0.29644716287840506,0
+drift,lsh_linear,2,b9,0.3388997952951442,0
+drift,lsh_linear,2,b10,0.4972318392790395,0
+drift,lsh_linear,3,b7,0.48074120389835534,0
+drift,lsh_linear,3,b8,0.21720103492261586,0
+drift,lsh_linear,3,b9,0.33732121093784534,0
+drift,lsh_linear,3,b10,0.4843097755896495,0
+drift,lsh_linear,4,b7,0.4947324094982563,0
+drift,lsh_linear,4,b8,0.22189794964532109,0
+drift,lsh_linear,4,b9,0.33323637621458446,0
+drift,lsh_linear,4,b10,0.4547212231060478,0
+drift,lsh_linear,5,b7,0.47183192651489375,0
+drift,lsh_linear,5,b8,0.15365802572218715,0
+drift,lsh_linear,5,b9,0.31432938196020066,0
+drift,lsh_linear,5,b10,0.4171490136486417,0
+drift,lsh_linear,6,b7,0.4751437991323215,0
+drift,lsh_linear,6,b8,0.1853860573497994,0
+drift,lsh_linear,6,b9,0.2999575192561359,0
+drift,lsh_linear,6,b10,0.44174520646244303,0
+drift,lsh_linear,7,b7,0.4897880216199188,0
+drift,lsh_linear,7,b8,0.30409144439895475,0
+drift,lsh_linear,7,b9,0.36902262934176083,0
+drift,lsh_linear,7,b10,0.43377831529334676,0
+drift,lsh_linear,8,b7,0.5703638499190875,0
+drift,lsh_linear,8,b8,0.2078143614995268,0
+drift,lsh_linear,8,b9,0.3102345589784632,0
+drift,lsh_linear,8,b10,0.4516608479799451,0
+drift,lsh_linear,9,b7,0.5194717023106483,0
+drift,lsh_linear,9,b8,0.235148409780601,0
+drift,lsh_linear,9,b9,0.336741512964448,0
+drift,lsh_linear,9,b10,0.5024608423262986,0
+drift,svm_rbf,0,b7,0.5364721381330904,0
+drift,svm_rbf,0,b8,0.1914326818182235,0
+drift,svm_rbf,0,b9,0.37153906369982476,0
+drift,svm_rbf,0,b10,0.3980417064327859,0
+drift,svm_rbf,1,b7,0.4540423789975905,0
+drift,svm_rbf,1,b8,0.1890733380095082,0
+drift,svm_rbf,1,b9,0.3054771505376344,0
+drift,svm_rbf,1,b10,0.32162602559465175,0
+drift,svm_rbf,2,b7,0.5217162729735093,0
+drift,svm_rbf,2,b8,0.1916581058112785,0
+drift,svm_rbf,2,b9,0.40067455631909654,0
+drift,svm_rbf,2,b10,0.40396334538472933,0
+drift,svm_rbf,3,b7,0.47934677899790695,0
+drift,svm_rbf,3,b8,0.19202026719038903,0
+drift,svm_rbf,3,b9,0.2849730988626116,0
+drift,svm_rbf,3,b10,0.32812704358638234,0
+drift,svm_rbf,4,b7,0.5103918072388087,0
+drift,svm_rbf,4,b8,0.19046381688085567,0
+drift,svm_rbf,4,b9,0.36873808677348147,0
+drift,svm_rbf,4,b10,0.3776460968409781,0
+drift,svm_rbf,5,b7,0.4917103192729199,0
+drift,svm_rbf,5,b8,0.19125687927963486,0
+drift,svm_rbf,5,b9,0.3175676909441547,0
+drift,svm_rbf,5,b10,0.3583280880791641,0
+drift,svm_rbf,6,b7,0.4978272603572378,0
+drift,svm_rbf,6,b8,0.19495146719709047,0
+drift,svm_rbf,6,b9,0.3340917046133294,0
+drift,svm_rbf,6,b10,0.3448814623439495,0
+drift,svm_rbf,7,b7,0.5493528074940537,0
+drift,svm_rbf,7,b8,0.2321227669325637,0
+drift,svm_rbf,7,b9,0.4268405223911342,0
+drift,svm_rbf,7,b10,0.4162972819326957,0
+drift,svm_rbf,8,b7,0.518454413426995,0
+drift,svm_rbf,8,b8,0.1930291956562482,0
+drift,svm_rbf,8,b9,0.32128536830291216,0
+drift,svm_rbf,8,b10,0.3541920383512564,0
+drift,svm_rbf,9,b7,0.5419532463103761,0
+drift,svm_rbf,9,b8,0.19440713476503557,0
+drift,svm_rbf,9,b9,0.4195838127919211,0
+drift,svm_rbf,9,b10,0.38194270651408835,0
+drift,random_forest,0,b7,0.3755946561062729,0
+drift,random_forest,0,b8,0.22096822096822097,0
+drift,random_forest,0,b9,0.4176541465191193,0
+drift,random_forest,0,b10,0.39111075120770905,0
+drift,random_forest,1,b7,0.367849571407191,0
+drift,random_forest,1,b8,0.23901234567901233,0
+drift,random_forest,1,b9,0.37786165277014877,0
+drift,random_forest,1,b10,0.41197300688101574,0
+drift,random_forest,2,b7,0.3778357856913877,0
+drift,random_forest,2,b8,0.24511049054405473,0
+drift,random_forest,2,b9,0.3348866959064327,0
+drift,random_forest,2,b10,0.3968369937930378,0
+drift,random_forest,3,b7,0.3643848118834631,0
+drift,random_forest,3,b8,0.228377311214902,0
+drift,random_forest,3,b9,0.35082748607169134,0
+drift,random_forest,3,b10,0.3775307659065958,0
+drift,random_forest,4,b7,0.3531851896851763,0
+drift,random_forest,4,b8,0.232943503229588,0
+drift,random_forest,4,b9,0.36405847329600993,0
+drift,random_forest,4,b10,0.39334393155036823,0
+drift,random_forest,5,b7,0.3323287187551179,0
+drift,random_forest,5,b8,0.24343732628788095,0
+drift,random_forest,5,b9,0.3322375017524432,0
+drift,random_forest,5,b10,0.37187865944910453,0
+drift,random_forest,6,b7,0.3777625535091788,0
+drift,random_forest,6,b8,0.2349483631836573,0
+drift,random_forest,6,b9,0.38060907166334745,0
+drift,random_forest,6,b10,0.40650442449658514,0
+drift,random_forest,7,b7,0.382255634747468,0
+drift,random_forest,7,b8,0.17840995519689914,0
+drift,random_forest,7,b9,0.21572420634920633,0
+drift,random_forest,7,b10,0.38965322458029555,0
+drift,random_forest,8,b7,0.39954588104614636,0
+drift,random_forest,8,b8,0.2881068595833696,0
+drift,random_forest,8,b9,0.4321385331508571,0
+drift,random_forest,8,b10,0.38470055586428736,0
+drift,random_forest,9,b7,0.38652284844908963,0
+drift,random_forest,9,b8,0.24476402263530436,0
+drift,random_forest,9,b9,0.40169810689976965,0
+drift,random_forest,9,b10,0.40277347503679856,0
+drift,mlp,0,b7,0.4932720057926197,0
+drift,mlp,0,b8,0.3467585919438389,0
+drift,mlp,0,b9,0.5109097241908809,0
+drift,mlp,0,b10,0.4290472404590342,0
+drift,mlp,1,b7,0.43660274347196015,0
+drift,mlp,1,b8,0.3611936797364339,0
+drift,mlp,1,b9,0.5128312311148132,0
+drift,mlp,1,b10,0.43608540911932203,0
+drift,mlp,2,b7,0.42563917326180883,0
+drift,mlp,2,b8,0.34446549243183183,0
+drift,mlp,2,b9,0.5123268544629397,0
+drift,mlp,2,b10,0.44839539758859437,0
+drift,mlp,3,b7,0.4265122905479417,0
+drift,mlp,3,b8,0.3346268408154968,0
+drift,mlp,3,b9,0.5093010465443601,0
+drift,mlp,3,b10,0.42334858339856046,0
+drift,mlp,4,b7,0.43520384288234415,0
+drift,mlp,4,b8,0.4112664981187106,0
+drift,mlp,4,b9,0.5117126233240578,0
+drift,mlp,4,b10,0.4563813140260285,0
+drift,mlp,5,b7,0.46692573454895037,0
+drift,mlp,5,b8,0.4222807257553958,0
+drift,mlp,5,b9,0.5117126233240578,0
+drift,mlp,5,b10,0.4340882340561399,0
+drift,mlp,6,b7,0.41011195065344874,0
+drift,mlp,6,b8,0.3528145659179343,0
+drift,mlp,6,b9,0.5145260175026026,0
+drift,mlp,6,b10,0.42072558112504993,0
+drift,mlp,7,b7,0.3509651176215515,0
+drift,mlp,7,b8,0.21624939579911437,0
+drift,mlp,7,b9,0.3693346504125709,0
+drift,mlp,7,b10,0.4268282602721251,0
+drift,mlp,8,b7,0.41507199233965025,0
+drift,mlp,8,b8,0.2857255579381894,0
+drift,mlp,8,b9,0.5162655415395149,0
+drift,mlp,8,b10,0.4338270173504571,0
+drift,mlp,9,b7,0.4943871890642069,0
+drift,mlp,9,b8,0.37993029581774906,0
+drift,mlp,9,b9,0.5131095461099474,0
+drift,mlp,9,b10,0.43491175417233535,0
+drift,raw_knn,0,b7,0.44231654276810034,0
+drift,raw_knn,0,b8,0.1192166979850594,0
+drift,raw_knn,0,b9,0.29725419195902325,0
+drift,raw_knn,0,b10,0.4584008006042066,0
+drift,raw_knn,1,b7,0.435685973797149,0
+drift,raw_knn,1,b8,0.1332113181931448,0
+drift,raw_knn,1,b9,0.2780016443167072,0
+drift,raw_knn,1,b10,0.4302514322580153,0
+drift,raw_knn,2,b7,0.43996112303780993,0
+drift,raw_knn,2,b8,0.14505875397834483,0
+drift,raw_knn,2,b9,0.2950736566038299,0
+drift,raw_knn,2,b10,0.4617384224859243,0
+drift,raw_knn,3,b7,0.42658465054691125,0
+drift,raw_knn,3,b8,0.17786017732208004,0
+drift,raw_knn,3,b9,0.30569758604171215,0
+drift,raw_knn,3,b10,0.4661819394036986,0
+drift,raw_knn,4,b7,0.43898645248143975,0
+drift,raw_knn,4,b8,0.1941568374609676,0
+drift,raw_knn,4,b9,0.3065555292969501,0
+drift,raw_knn,4,b10,0.48213062672962675,0
+drift,raw_knn,5,b7,0.43101315724255795,0
+drift,raw_knn,5,b8,0.1338315609117194,0
+drift,raw_knn,5,b9,0.26103751775981604,0
+drift,raw_knn,5,b10,0.4327353120077175,0
+drift,raw_knn,6,b7,0.4371280303313308,0
+drift,raw_knn,6,b8,0.13522973144966272,0
+drift,raw_knn,6,b9,0.2947068612391193,0
+drift,raw_knn,6,b10,0.466122313516338,0
+drift,raw_knn,7,b7,0.44692776802516015,0
+drift,raw_knn,7,b8,0.17109878614162968,0
+drift,raw_knn,7,b9,0.2950810110521885,0
+drift,raw_knn,7,b10,0.44925567664162297,0
+drift,raw_knn,8,b7,0.4448128673749729,0
+drift,raw_knn,8,b8,0.13403361344537815,0
+drift,raw_knn,8,b9,0.2880983504260291,0
+drift,raw_knn,8,b10,0.44770084927237547,0
+drift,raw_knn,9,b7,0.4307864896465896,0
+drift,raw_knn,9,b8,0.12209094163981382,0
+drift,raw_knn,9,b9,0.2606342942358317,0
+drift,raw_knn,9,b10,0.44968500710377385,0
+weak,flyhash standard,0,weak,0.37740979773674516,0
+weak,flyhash standard,1,weak,0.48200361022494204,0
+weak,flyhash standard,2,weak,0.425539222115862,0
+weak,flyhash standard,3,weak,0.4912834629900167,0
+weak,flyhash standard,4,weak,0.6210218294976478,0
+weak,flyhash standard,5,weak,0.5392287736453143,0
+weak,flyhash standard,6,weak,0.4333124769210266,0
+weak,flyhash standard,7,weak,0.5101960560923294,0
+weak,flyhash standard,8,weak,0.4603269866056688,0
+weak,flyhash standard,9,weak,0.5471870877384183,0
+weak,flyhash +prep,0,weak,0.7900900714873037,0
+weak,flyhash +prep,1,weak,0.8033989211855728,0
+weak,flyhash +prep,2,weak,0.8103532714288413,0
+weak,flyhash +prep,3,weak,0.7761344045558518,0
+weak,flyhash +prep,4,weak,0.8081909780557113,0
+weak,flyhash +prep,5,weak,0.8040292903019722,0
+weak,flyhash +prep,6,weak,0.7229705708020178,0
+weak,flyhash +prep,7,weak,0.7979787523265784,0
+weak,flyhash +prep,8,weak,0.8052137669665814,0
+weak,flyhash +prep,9,weak,0.7694212877069851,0
+weak,flyhash +wiring,0,weak,0.5324770185225167,0
+weak,flyhash +wiring,1,weak,0.5992509608916899,0
+weak,flyhash +wiring,2,weak,0.44787447368464023,0
+weak,flyhash +wiring,3,weak,0.6113481416091853,0
+weak,flyhash +wiring,4,weak,0.4856505721710311,0
+weak,flyhash +wiring,5,weak,0.5809509354332936,0
+weak,flyhash +wiring,6,weak,0.48000958404470156,0
+weak,flyhash +wiring,7,weak,0.5372443814391962,0
+weak,flyhash +wiring,8,weak,0.595641226568943,0
+weak,flyhash +wiring,9,weak,0.6294727482685943,0
+weak,flyhash +output,0,weak,0.628084298880306,0
+weak,flyhash +output,1,weak,0.6527294216253507,0
+weak,flyhash +output,2,weak,0.660624217526752,0
+weak,flyhash +output,3,weak,0.6700625561819936,0
+weak,flyhash +output,4,weak,0.7321522332959022,0
+weak,flyhash +output,5,weak,0.6807430220095273,0
+weak,flyhash +output,6,weak,0.6607295997668933,0
+weak,flyhash +output,7,weak,0.6685710963519992,0
+weak,flyhash +output,8,weak,0.6610562900910208,0
+weak,flyhash +output,9,weak,0.6835273115768286,0
+weak,flyhash +prep+wiring,0,weak,0.738830909887016,0
+weak,flyhash +prep+wiring,1,weak,0.7576233299138364,0
+weak,flyhash +prep+wiring,2,weak,0.7435346631075893,0
+weak,flyhash +prep+wiring,3,weak,0.7906060160883862,0
+weak,flyhash +prep+wiring,4,weak,0.7502818375401649,0
+weak,flyhash +prep+wiring,5,weak,0.7769411903470825,0
+weak,flyhash +prep+wiring,6,weak,0.7821233545886566,0
+weak,flyhash +prep+wiring,7,weak,0.7832368551175611,0
+weak,flyhash +prep+wiring,8,weak,0.796008791831447,0
+weak,flyhash +prep+wiring,9,weak,0.7733670844282701,0
+weak,flyhash +prep+output,0,weak,0.7863330602357842,0
+weak,flyhash +prep+output,1,weak,0.8045538014567297,0
+weak,flyhash +prep+output,2,weak,0.8282178283781562,0
+weak,flyhash +prep+output,3,weak,0.8425925023179821,0
+weak,flyhash +prep+output,4,weak,0.8197400721615228,0
+weak,flyhash +prep+output,5,weak,0.8208861338651628,0
+weak,flyhash +prep+output,6,weak,0.7957649961391061,0
+weak,flyhash +prep+output,7,weak,0.7950885401762081,0
+weak,flyhash +prep+output,8,weak,0.8440826630219819,0
+weak,flyhash +prep+output,9,weak,0.8234564786953119,0
+weak,flyhash +wiring+output,0,weak,0.6185233812968923,0
+weak,flyhash +wiring+output,1,weak,0.6459510314345156,0
+weak,flyhash +wiring+output,2,weak,0.6399536965939667,0
+weak,flyhash +wiring+output,3,weak,0.656462927658388,0
+weak,flyhash +wiring+output,4,weak,0.6569265902619704,0
+weak,flyhash +wiring+output,5,weak,0.6617536882962504,0
+weak,flyhash +wiring+output,6,weak,0.6511773320048436,0
+weak,flyhash +wiring+output,7,weak,0.6304714977474197,0
+weak,flyhash +wiring+output,8,weak,0.6621681689848841,0
+weak,flyhash +wiring+output,9,weak,0.6808170586578856,0
+weak,flyhash OPTIMIZED,0,weak,0.7718670324146691,0
+weak,flyhash OPTIMIZED,1,weak,0.7987109911976552,0
+weak,flyhash OPTIMIZED,2,weak,0.7966689601228029,0
+weak,flyhash OPTIMIZED,3,weak,0.8026852659254775,0
+weak,flyhash OPTIMIZED,4,weak,0.8129295279221337,0
+weak,flyhash OPTIMIZED,5,weak,0.787868474693085,0
+weak,flyhash OPTIMIZED,6,weak,0.7811096628728823,0
+weak,flyhash OPTIMIZED,7,weak,0.7962299554502072,0
+weak,flyhash OPTIMIZED,8,weak,0.8368542236815572,0
+weak,flyhash OPTIMIZED,9,weak,0.810852712909193,0
+weak,raw_linear,0,weak,0.7854086391777232,0
+weak,raw_linear,1,weak,0.8388206981371956,0
+weak,raw_linear,2,weak,0.829361482578071,0
+weak,raw_linear,3,weak,0.8514536296423878,0
+weak,raw_linear,4,weak,0.8229678125376796,0
+weak,raw_linear,5,weak,0.8484599065273818,0
+weak,raw_linear,6,weak,0.8147136513993178,0
+weak,raw_linear,7,weak,0.8394805223594628,0
+weak,raw_linear,8,weak,0.8327387356672812,0
+weak,raw_linear,9,weak,0.8526242316803679,0
+weak,lsh_linear,0,weak,0.7947689046430297,0
+weak,lsh_linear,1,weak,0.815038441232471,0
+weak,lsh_linear,2,weak,0.7901212060161408,0
+weak,lsh_linear,3,weak,0.8151501077437517,0
+weak,lsh_linear,4,weak,0.8012660531956824,0
+weak,lsh_linear,5,weak,0.7996292178622045,0
+weak,lsh_linear,6,weak,0.7947441991219883,0
+weak,lsh_linear,7,weak,0.8044925316442981,0
+weak,lsh_linear,8,weak,0.8115592933218526,0
+weak,lsh_linear,9,weak,0.8157924229774095,0
+weak,svm_rbf,0,weak,0.7499352922683524,0
+weak,svm_rbf,1,weak,0.7924759616767215,0
+weak,svm_rbf,2,weak,0.771190253347897,0
+weak,svm_rbf,3,weak,0.8023211207987994,0
+weak,svm_rbf,4,weak,0.7900436292495585,0
+weak,svm_rbf,5,weak,0.8038934930767961,0
+weak,svm_rbf,6,weak,0.7505103271341375,0
+weak,svm_rbf,7,weak,0.7687907472406814,0
+weak,svm_rbf,8,weak,0.7670836645737076,0
+weak,svm_rbf,9,weak,0.8515391726456961,0
+weak,random_forest,0,weak,0.6372888203727574,0
+weak,random_forest,1,weak,0.6766508677085857,0
+weak,random_forest,2,weak,0.6482298829911818,0
+weak,random_forest,3,weak,0.6647199399327882,0
+weak,random_forest,4,weak,0.6707320817710428,0
+weak,random_forest,5,weak,0.6696985079873903,0
+weak,random_forest,6,weak,0.6143221599996141,0
+weak,random_forest,7,weak,0.6620191725047765,0
+weak,random_forest,8,weak,0.6479146502963925,0
+weak,random_forest,9,weak,0.6817356183785906,0
+weak,mlp,0,weak,0.7890427524970945,0
+weak,mlp,1,weak,0.78446372691945,0
+weak,mlp,2,weak,0.7998125123521994,0
+weak,mlp,3,weak,0.7955887855328179,0
+weak,mlp,4,weak,0.7729072548060166,0
+weak,mlp,5,weak,0.8106596945042118,0
+weak,mlp,6,weak,0.7893414143517831,0
+weak,mlp,7,weak,0.790885857084861,0
+weak,mlp,8,weak,0.801223091197242,0
+weak,mlp,9,weak,0.7967630898997341,0
+weak,raw_knn,0,weak,0.8156318546628016,0
+weak,raw_knn,1,weak,0.838972655346673,0
+weak,raw_knn,2,weak,0.8314442383004289,0
+weak,raw_knn,3,weak,0.8347754307277487,0
+weak,raw_knn,4,weak,0.8369836280322417,0
+weak,raw_knn,5,weak,0.8437172668885801,0
+weak,raw_knn,6,weak,0.8109725430025568,0
+weak,raw_knn,7,weak,0.8200422606977393,0
+weak,raw_knn,8,weak,0.8367220763227706,0
+weak,raw_knn,9,weak,0.8436723517333083,0

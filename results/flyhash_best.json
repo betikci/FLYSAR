@@ -1,0 +1,37 @@
+{
+  "knn": {
+    "params": {
+      "n_kc": 2000,
+      "wta_frac": 0.05,
+      "n_inputs": 48,
+      "n_neighbors": 1
+    },
+    "val_macro_f1_mean": 0.9731,
+    "val_macro_f1_std": 0.0045,
+    "model_kb": 279.6
+  },
+  "prototype": {
+    "params": {
+      "n_kc": 4000,
+      "wta_frac": 0.02,
+      "n_inputs": 48
+    },
+    "val_macro_f1_mean": 0.7975,
+    "val_macro_f1_std": 0.0292,
+    "model_kb": 156.2
+  },
+  "linear": {
+    "params": {
+      "n_kc": 4000,
+      "wta_frac": 0.1,
+      "n_inputs": 24,
+      "C": 10.0
+    },
+    "val_macro_f1_mean": 0.9817,
+    "val_macro_f1_std": 0.0108,
+    "model_kb": 156.3
+  },
+  "_reference_raw_1nn": {
+    "val_macro_f1_mean": 0.987
+  }
+}
